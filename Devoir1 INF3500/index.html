@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up – BookLeaf</title>
+    <link rel="stylesheet" href="index.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="page-wrapper">
+      <!-- Left section: form -->
+      <section class="form-section">
+        <h1 class="main-title">Ready to start your success story?</h1>
+        <p class="subtitle">
+          Signup to our website and start leafing through your favorite
+          literature today!
+        </p>
+
+        <div class="form-group">
+          <label for="fullname" class="form-label">Full name</label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            class="form-input"
+            placeholder="Jane Doe"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email" class="form-label">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="form-input"
+            placeholder="janedoe@mail.com"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="area" class="form-label">Area of interest</label>
+          <select id="area" name="area" class="form-input form-select">
+            <option value="" disabled selected></option>
+            <option value="fiction">Fiction</option>
+            <option value="non-fiction">Non-Fiction</option>
+            <option value="science">Science</option>
+            <option value="history">History</option>
+            <option value="philosophy">Philosophy</option>
+            <option value="poetry">Poetry</option>
+          </select>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="terms" name="terms" class="checkbox" />
+          <label for="terms" class="checkbox-label">
+            I agree to the
+            <a href="#" class="link">Terms &amp; Conditions</a>
+          </label>
+        </div>
+
+        <button type="button" class="btn-signup">Sign up</button>
+      </section>
+
+      <!-- Right section: illustration -->
+      <section class="illustration-section" aria-hidden="true">
+        <img
+          src="/Users/user/Devoir1 INF3500/image2026.jpeg"
+          alt="A person reading a book with a cat nearby"
+          class="illustration-img"
+        />
+      </section>
+    </main>
+  </body>
+</html>
